@@ -9,7 +9,7 @@
 
 ### 🚀 What I'm up to
 
-- 🔭 **Currently working on:** [My NixOS config](https://github.com/Strange500/nixos-config) & [my Next.js portfolio](https://github.com/Strange500/nextPortfolio)
+- 🔭 **Currently working on:** [My NixOS config](https://github.com/Strange500/nixos-config), [my Pico Ledger project](https://github.com/Strange500/pico-ledger) & [my Bitcoin node tracker](https://github.com/Strange500/min-btc-node)
 - 🌱 **Currently learning:** Rust, TypeScript & Nix
 - 👨‍💻 **My projects:** Available at [portfolio.qgroget.com](https://portfolio.qgroget.com)
 
